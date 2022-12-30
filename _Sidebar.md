@@ -1,8 +1,14 @@
-[Home](Home.md)
-[General](General.md)
-[Getting Started](Getting-Started.md)
-[Technical Details](Technical-Details.md)
-[Getting Involved](Getting-Involved.md)
-[Creating Front-end](Creating-Front-end.md)
-[System Packages](System-Packages.md)
+[Home](https://github.com/woofer-org/libwoofer/wiki/Home)
+
+[General](https://github.com/woofer-org/libwoofer/wiki/General)
+
+[Getting Started](https://github.com/woofer-org/libwoofer/wiki/Getting-Started)
+
+[Technical Details](https://github.com/woofer-org/libwoofer/wiki/Technical-Details)
+
+[Getting Involved](https://github.com/woofer-org/libwoofer/wiki/Getting-Involved)
+
+[Creating Front-end](https://github.com/woofer-org/libwoofer/wiki/Creating-Front-end)
+
+[System Packages](https://github.com/woofer-org/libwoofer/wiki/System-Packages)
 
